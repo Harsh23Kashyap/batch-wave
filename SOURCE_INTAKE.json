@@ -1,0 +1,82 @@
+{
+  "name": "Suhas N. Diggavi",
+  "role": "Professor, UCLA Electrical and Computer Engineering",
+  "official_source": "https://www.ee.ucla.edu/suhas-diggavi/",
+  "checked": "2026-12-16",
+  "original294_fullname_or_surname_matches": [],
+  "prior180_fullname_or_surname_matches": [],
+  "scope_note": "Additional UCLA ECE research fit beyond the saved77CS/jointroster; not a completedECEcensus or proof ofCSprogramadvising.",
+  "paper_candidate": "https://proceedings.mlr.press/v130/nikolopoulos21a.html",
+  "paper_full_read": false,
+  "new_mail_sent": false,
+  "main_pdf_pages": 11,
+  "supplement_pdf_pages": 11,
+  "main_layout_lines": 776,
+  "supplement_layout_lines": 951,
+  "main_text_read_to_EOF": true,
+  "main_read_layout_ranges": [
+    [
+      1,
+      190
+    ],
+    [
+      191,
+      380
+    ],
+    [
+      381,
+      570
+    ],
+    [
+      571,
+      776
+    ]
+  ],
+  "main_figures_visually_inspected": true,
+  "supplement_text_read_to_EOF": true,
+  "source_hashes": {
+    "sources/paper.pdf": "4fb06cd03a07f147e46ea194598888ec160b40c5592b12bd1899432898a796e2",
+    "sources/supplement.pdf": "b7d5aa5e03a88035f2d89ef7e715bf8e06122ab2d94a01d8e8599eb12c68c0ae"
+  },
+  "supplement_read_layout_ranges": [
+    [
+      1,
+      185
+    ],
+    [
+      186,
+      375
+    ],
+    [
+      376,
+      565
+    ],
+    [
+      566,
+      755
+    ],
+    [
+      756,
+      951
+    ]
+  ],
+  "supplement_figures_visually_inspected": true,
+  "numbered_figures_total": 12,
+  "algorithm1_visually_inspected": true,
+  "main_visual_pages": [
+    4,
+    8,
+    9
+  ],
+  "supplement_visual_pages": [
+    2,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "full_reading_complete": true,
+  "author_code_search": "Focusedpaper-title/GitHubsearchdidnotidentifyauthorimplementation; notproofnoneexists",
+  "study_design": "STUDY_DESIGN_DRAFT.md"
+}

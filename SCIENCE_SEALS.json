@@ -1,0 +1,31 @@
+{
+  "files": {
+    "FINDINGS.md": "d67644f3f4b8812aa5bb681ded4b5462668efa5419fc3cdde3645510e659bdec",
+    "FREEZE.json": "4b77ce1ea03568492a64c57a62f491a960ab1d92b2496f33d42ba946fe87d593",
+    "PROTOCOL.md": "804aab353f03b9329a4eee6af21fd7bedc005107a2f858d6be25fee40bb16e36",
+    "SOURCE_INTAKE.json": "f37f00a1b43e6f381ac62774bf551a91d7a268daea9354685ebb12cee43b55c3",
+    "SOURCE_READING.md": "2647f827447394bace776e619997b4b82c6f17427914171135d5df434cc7967f",
+    "STUDY_DESIGN_DRAFT.md": "1b8e6c94efade833ed31dc93881e4d1918d515ad9da658fd9c7d253ea7f073f1",
+    "analyze.py": "2bc3d63cf3db552a5c3135666e6a5f9c6d9b3f98b93eb68ba8550f79dafd5d73",
+    "check_analysis_fixture.py": "af70463a72970c30cacdaee28716566ee82c9c2e9c93d51b52703d4cf4e7b8e4",
+    "check_policy_fixtures.py": "eeaa5b098a0a689ee7d6a5360fb00db68bdde163f517f6319b413efd099a38e0",
+    "first-results/analysis.json": "6bd369d913b8214d412de6ddfed1a915b66a4bb1dff81d966ee3076b4e2f9b5f",
+    "first-results/calibration-metrics.json": "885d2b2a51fc9e1fc75fd7f4a1c08159fd536aa653c6f74fd3c23fac10909086",
+    "first-results/calibration-traces.jsonl.gz": "d0189828594993aaf424ac266d86afe8fa42b767e7320bda9a9e3e71616415e3",
+    "first-results/evaluation-traces.jsonl.gz": "767eb9c7677cbea2c803c183bbfcd36a1cfa4f1a23c0844ff993d6ac96117754",
+    "first-results/independent-validation.json": "94dca1d5b141957b366d57306d0845b43ceb9d85878ed7026b57f01d4eaac782",
+    "first-results/metrics.json": "4660ea58baf9d766b4d24859038707f20d4f31a736292def121ba8d5b8ad303a",
+    "first-results/selection.json": "36671420621f69fcd579f3fcf08e0e3c306df03f8e929c7e76649370a7aff44f",
+    "first-results/started.json": "d0b8d83a48157f8db2cb2886e45cf38f58ee5fce3b063819789f8ba1383188be",
+    "first-results/terminal.json": "71d31179798036b1d7efff3c178c462483bb31f5278602bc43e782c3659a5db1",
+    "policies.py": "20abeb6e8d98847fef2cc4bdc4c684b6edc772accbb5226a4434e65c0fc824bf",
+    "prepare_inputs.py": "b40e46a69f1314bcfbfe4330873e12cbdbaf8a987856d900899ad63c006bf16a",
+    "qa/analysis-fixture.json": "6a408735c928c1cb01efb4a005a1465c1955ed089997619c2ac0c884529e3335",
+    "qa/policy-fixtures.json": "eda256a1b70a876dbb3f12e264a8c332b2fc3ab4692a35b50f6433d19fb92698",
+    "qa/resource-smoke.json": "663109c3ffc03ea4dfd46675d26b81a49b4fe8afb702f6cea35f6a146157c2f8",
+    "resource_smoke.py": "0c7bb22bd3c31bfdd6e42446dd03d534b991a624691335a1bb48543717fa94c6",
+    "scenario-inputs.json": "6ddd57db6a91dc88ab4ff5eae1f52628f38ce61ae7299c8b4cec4df1b548fee2",
+    "study.py": "31f99b55b2b54f6f667d7618fd78b2c744cd6924dc2a693779d7a79ca3ca4722",
+    "verify_traces.py": "8e69047cbdfc77979fbc6f668ebe8486299c2e7f7575e8268794ab9ca4f21ec7"
+  }
+}

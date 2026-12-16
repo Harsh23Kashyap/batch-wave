@@ -1,0 +1,11 @@
+# Batch Wave: a finite-capacity inspection bench
+
+The question is whether fewer tests finish sooner. Use a scheduling-board composition: oyster surface #f3f4f1, graphite #26332e, ink green #375b47, neutral rules #c6cec7, coral #a24737 only for positive-test semantics. Local system sans and tabular monospace numbers; 4/8px spacing,44px targets,3px contrasting focus, no gradient/glow or repeated metric-card grid. Headline 64px desktop/42px phone. A batch-lane drawing is the signature, not decoration.
+
+State the primary result and the stronger simple control before the tool. All480 held-out cases are accessible, first saved case default rather than a selected winner. Choose capacity and policy, then step through saved submission batches. A compact full-trace SVG compresses sequential batches horizontally; explicit numeric chunk counts and full batch table prevent misleading proportional interpretation. Changing capacity recalculates sum ceil(batch/C), not a fresh simulation. Compare all six policies and all12 strata. Never hide the literal R=M final call limitation.
+
+Useful task: inspect which batches consume rounds, annotate that case and export its exact batch sizes, positive-test counts, all controls, primary and limits. Notes persist locally with clear/Undo and graceful denied-storage fallback. Downloaded Markdown and JSON must be read back. Integrity-checked evidence; missing/tampered evidence blocks review/export with Retry, never fabricated zero. Loading, empty/no matching case, large batches and long notes are explicit states.
+
+Finite click-to-play batch stepping, maximum12 transitions then stop; static previous/next always available. Stop on change, page hidden and offscreen; reduced motion disables automatic stepping. Scope-first concise text, deeper methods and tables in disclosures. Source-reading ledger retained; stale early paper_full_read:false flag is superseded by later full_reading_complete:true with complete coverage fields, documented separately without rewriting sealed files.
+
+Verify desktop,phone,tablet,keyboard,notes,export,all six policies,capacity monotonicity and fault recovery in native browser. Keep manual spoken-reader/real-device/OS-motion gaps explicit. Publication requires science seals, projection checks, exact-head CI and actual artifact/local/hosted bytes. No outreach.

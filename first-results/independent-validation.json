@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "independent_policy_traces_checked": 4800,
+  "individual_OR_observations_checked": 1512137,
+  "metric_rows_checked": 19200,
+  "calibration_choices_checked": 4,
+  "source_policy_imported": false,
+  "scope": "Saved observation/decoding/scheduling aggregates checked; source inspection establishes generator information boundary and selection ordering."
+}

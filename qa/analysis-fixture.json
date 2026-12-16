@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "authored_cases": 800,
+  "authored_policy_traces": 4800,
+  "authored_metric_rows": 19200,
+  "known_primary_minus1_and_interval_minus1_checked": true,
+  "wrong_OR_rehashed_trace_rejected": true,
+  "prepared_workload_inputs_or_outcomes_used": false
+}

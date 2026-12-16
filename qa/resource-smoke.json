@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "authored_large_traces": 18,
+  "components_each": 1000,
+  "elapsed_seconds": 0.02565395800047554,
+  "largest_trace_json_bytes": 133703,
+  "prepared_workload_cases_read": false,
+  "scope": "Bounded CPU smoke, not full workload completion."
+}

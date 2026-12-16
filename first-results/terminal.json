@@ -1,0 +1,17 @@
+{
+  "state": "complete",
+  "cases": 800,
+  "policy_traces": 4800,
+  "metrics": 19200,
+  "evaluation_cases": 480,
+  "all_decoded": true,
+  "finished_utc": "2026-12-16T03:37:54Z",
+  "files": {
+    "started.json": "d0b8d83a48157f8db2cb2886e45cf38f58ee5fce3b063819789f8ba1383188be",
+    "calibration-metrics.json": "885d2b2a51fc9e1fc75fd7f4a1c08159fd536aa653c6f74fd3c23fac10909086",
+    "selection.json": "36671420621f69fcd579f3fcf08e0e3c306df03f8e929c7e76649370a7aff44f",
+    "metrics.json": "4660ea58baf9d766b4d24859038707f20d4f31a736292def121ba8d5b8ad303a",
+    "calibration-traces.jsonl.gz": "d0189828594993aaf424ac266d86afe8fa42b767e7320bda9a9e3e71616415e3",
+    "evaluation-traces.jsonl.gz": "767eb9c7677cbea2c803c183bbfcd36a1cfa4f1a23c0844ff993d6ac96117754"
+  }
+}

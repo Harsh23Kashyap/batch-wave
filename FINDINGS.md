@@ -1,0 +1,11 @@
+# Batch Wave: tests saved, rounds spent
+
+The calibration-only selector chose family screening at capacities 4, 8 and 32, and the community R=M policy at capacity 1. At capacity 8, family screening averaged 22.529 rounds against 55.323 for this specified R=M implementation, a paired difference of −32.794 rounds (stratified 95% bootstrap interval −33.942 to −31.650). It was quicker on 396 evaluation cases, slower on 83 and tied on one.
+
+This does not establish a new algorithmic advantage: the selected policy is exactly the simple family-screen control. It spends more tests: 174.875 versus 111.669 on average. At capacity 1 those test counts are also the round costs, and R=M wins on average. The result makes the cost-model tradeoff visible, under the registered batch barriers. It does not establish optimal scheduling or real production latency.
+
+All 800 synthetic cases completed with exact decoding under all six policies. An independent verifier recomputed all 4,800 traces, 1,512,137 noiseless OR observations, 19,200 metric rows and four calibration choices. Calibration choices were persisted before held-out traces were executed. The implementation/protocol/input freeze was committed at 25e25c8 before execution. No failed workload attempts or reruns occurred.
+
+The paper already discusses staged/adaptive testing and optimizations. This is an independent implementation of its specified Algorithm 1 abstraction plus a finite-capacity audit; it is not an original-figure reproduction. The literal final BSA call in the R=M arm can test members already inferably negative. A stronger optimized community implementation is not evaluated. A fixed barrier scheduler may waste capacity relative to a work-conserving dependency scheduler. Workloads, group structure, noiseless tests and unit duration are authored assumptions, not observed faults, clinical tests or a production evaluation.
+
+The application is a saved-trace software diagnosis review desk. It exposes test-versus-round costs, a chosen workload's batch timeline, complete per-case controls, and a source-bound exported review. It cannot run tests against uploaded systems or predict actual seconds. A useful next experiment would compare a prospectively specified optimized R=M decoder and work-conserving scheduler with the same controls; that experiment is not run here.

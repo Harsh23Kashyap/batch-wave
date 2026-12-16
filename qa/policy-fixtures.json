@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "authored_truth_vectors": 256,
+  "policy_decoding_checks": 1536,
+  "hand_negative_test_counts": {
+    "individual": 8,
+    "family_screen": 2,
+    "global_bsa": 1,
+    "global_tree": 1,
+    "community_r1": 2,
+    "community_all": 2
+  },
+  "hand_positive_test_counts": {
+    "individual": 8,
+    "family_screen": 10,
+    "global_bsa": 15,
+    "global_tree": 15,
+    "community_r1": 11,
+    "community_all": 11
+  },
+  "workload_outcomes_computed": false,
+  "scope": "Authored exhaustive preflight only, not the prospective workload."
+}

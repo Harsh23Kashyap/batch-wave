@@ -1,0 +1,4045 @@
+{
+  "primary": {
+    "capacity": 8,
+    "cases": 480,
+    "selected_arm": "family_screen",
+    "mean_selected_minus_community_all_rounds": -32.79375,
+    "paired_stratified_bootstrap95": [
+      -33.94171875,
+      -31.649895833333332
+    ],
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 812716,
+    "better": 396,
+    "worse": 83,
+    "ties": 1,
+    "scope": "SyntheticnoiselessOR,unitduration,barrierscheduler;conditionalfixedmixture,notmeasuredproductionlatency"
+  },
+  "strong_controls": {
+    "family_screen": {
+      "mean_selected_minus_control_rounds": 0.0
+    },
+    "individual": {
+      "mean_selected_minus_control_rounds": -102.47083333333333
+    }
+  },
+  "choices": {
+    "1": "community_all",
+    "4": "family_screen",
+    "8": "family_screen",
+    "32": "family_screen"
+  },
+  "evaluation_summary": [
+    {
+      "capacity": 1,
+      "arm": "individual",
+      "cases": 480,
+      "mean_rounds": 1000.0,
+      "mean_tests": 1000.0
+    },
+    {
+      "capacity": 1,
+      "arm": "family_screen",
+      "cases": 480,
+      "mean_rounds": 174.875,
+      "mean_tests": 174.875
+    },
+    {
+      "capacity": 1,
+      "arm": "global_bsa",
+      "cases": 480,
+      "mean_rounds": 153.91666666666666,
+      "mean_tests": 153.91666666666666
+    },
+    {
+      "capacity": 1,
+      "arm": "global_tree",
+      "cases": 480,
+      "mean_rounds": 179.80416666666667,
+      "mean_tests": 179.80416666666667
+    },
+    {
+      "capacity": 1,
+      "arm": "community_r1",
+      "cases": 480,
+      "mean_rounds": 130.72083333333333,
+      "mean_tests": 130.72083333333333
+    },
+    {
+      "capacity": 1,
+      "arm": "community_all",
+      "cases": 480,
+      "mean_rounds": 111.66875,
+      "mean_tests": 111.66875
+    },
+    {
+      "capacity": 4,
+      "arm": "individual",
+      "cases": 480,
+      "mean_rounds": 250.0,
+      "mean_tests": 1000.0
+    },
+    {
+      "capacity": 4,
+      "arm": "family_screen",
+      "cases": 480,
+      "mean_rounds": 44.016666666666666,
+      "mean_tests": 174.875
+    },
+    {
+      "capacity": 4,
+      "arm": "global_bsa",
+      "cases": 480,
+      "mean_rounds": 153.91666666666666,
+      "mean_tests": 153.91666666666666
+    },
+    {
+      "capacity": 4,
+      "arm": "global_tree",
+      "cases": 480,
+      "mean_rounds": 47.81875,
+      "mean_tests": 179.80416666666667
+    },
+    {
+      "capacity": 4,
+      "arm": "community_r1",
+      "cases": 480,
+      "mean_rounds": 101.275,
+      "mean_tests": 130.72083333333333
+    },
+    {
+      "capacity": 4,
+      "arm": "community_all",
+      "cases": 480,
+      "mean_rounds": 63.31041666666667,
+      "mean_tests": 111.66875
+    },
+    {
+      "capacity": 8,
+      "arm": "individual",
+      "cases": 480,
+      "mean_rounds": 125.0,
+      "mean_tests": 1000.0
+    },
+    {
+      "capacity": 8,
+      "arm": "family_screen",
+      "cases": 480,
+      "mean_rounds": 22.529166666666665,
+      "mean_tests": 174.875
+    },
+    {
+      "capacity": 8,
+      "arm": "global_bsa",
+      "cases": 480,
+      "mean_rounds": 153.91666666666666,
+      "mean_tests": 153.91666666666666
+    },
+    {
+      "capacity": 8,
+      "arm": "global_tree",
+      "cases": 480,
+      "mean_rounds": 26.860416666666666,
+      "mean_tests": 179.80416666666667
+    },
+    {
+      "capacity": 8,
+      "arm": "community_r1",
+      "cases": 480,
+      "mean_rounds": 96.4125,
+      "mean_tests": 130.72083333333333
+    },
+    {
+      "capacity": 8,
+      "arm": "community_all",
+      "cases": 480,
+      "mean_rounds": 55.322916666666664,
+      "mean_tests": 111.66875
+    },
+    {
+      "capacity": 32,
+      "arm": "individual",
+      "cases": 480,
+      "mean_rounds": 32.0,
+      "mean_tests": 1000.0
+    },
+    {
+      "capacity": 32,
+      "arm": "family_screen",
+      "cases": 480,
+      "mean_rounds": 6.466666666666667,
+      "mean_tests": 174.875
+    },
+    {
+      "capacity": 32,
+      "arm": "global_bsa",
+      "cases": 480,
+      "mean_rounds": 153.91666666666666,
+      "mean_tests": 153.91666666666666
+    },
+    {
+      "capacity": 32,
+      "arm": "global_tree",
+      "cases": 480,
+      "mean_rounds": 12.064583333333333,
+      "mean_tests": 179.80416666666667
+    },
+    {
+      "capacity": 32,
+      "arm": "community_r1",
+      "cases": 480,
+      "mean_rounds": 92.70833333333333,
+      "mean_tests": 130.72083333333333
+    },
+    {
+      "capacity": 32,
+      "arm": "community_all",
+      "cases": 480,
+      "mean_rounds": 49.260416666666664,
+      "mean_tests": 111.66875
+    }
+  ],
+  "paired_primary_records": [
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/0",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 48,
+      "difference": -19
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/1",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 64,
+      "difference": -34
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/2",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 32,
+      "community_all_rounds": 83,
+      "difference": -51
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/3",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 68,
+      "difference": -38
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/4",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 56,
+      "difference": -27
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/5",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 56,
+      "difference": -26
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/6",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 50,
+      "difference": -21
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/7",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 47,
+      "difference": -18
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/8",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 28,
+      "community_all_rounds": 39,
+      "difference": -11
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/9",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 27,
+      "community_all_rounds": 24,
+      "difference": 3
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/10",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 66,
+      "difference": -36
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/11",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 62,
+      "difference": -32
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/12",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 26,
+      "community_all_rounds": 14,
+      "difference": 12
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/13",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 68,
+      "difference": -38
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/14",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 47,
+      "difference": -18
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/15",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 53,
+      "difference": -24
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/16",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 27,
+      "community_all_rounds": 34,
+      "difference": -7
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/17",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 49,
+      "difference": -20
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/18",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 32,
+      "community_all_rounds": 81,
+      "difference": -49
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/19",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 54,
+      "difference": -25
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/20",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 63,
+      "difference": -33
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/21",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 27,
+      "community_all_rounds": 24,
+      "difference": 3
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/22",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 51,
+      "difference": -22
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/23",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 64,
+      "difference": -34
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/24",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 27,
+      "community_all_rounds": 25,
+      "difference": 2
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/25",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 79,
+      "difference": -49
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/26",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 50,
+      "difference": -21
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/27",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 28,
+      "community_all_rounds": 43,
+      "difference": -15
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/28",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 58,
+      "difference": -29
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/29",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 32,
+      "community_all_rounds": 92,
+      "difference": -60
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/30",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 43,
+      "difference": -14
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/31",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 28,
+      "community_all_rounds": 40,
+      "difference": -12
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/32",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 47,
+      "difference": -18
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/33",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 28,
+      "community_all_rounds": 38,
+      "difference": -10
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/34",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 72,
+      "difference": -42
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/35",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 28,
+      "community_all_rounds": 40,
+      "difference": -12
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/36",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 66,
+      "difference": -36
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/37",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 52,
+      "difference": -23
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/38",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 67,
+      "difference": -37
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.4/39",
+      "stratum": "F200-M5-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 53,
+      "difference": -24
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/0",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 31,
+      "community_all_rounds": 79,
+      "difference": -48
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/1",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 65,
+      "difference": -35
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/2",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 43,
+      "difference": -14
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/3",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 72,
+      "difference": -42
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/4",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 31,
+      "community_all_rounds": 80,
+      "difference": -49
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/5",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 28,
+      "community_all_rounds": 44,
+      "difference": -16
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/6",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 58,
+      "difference": -28
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/7",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 56,
+      "difference": -27
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/8",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 71,
+      "difference": -41
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/9",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 27,
+      "community_all_rounds": 26,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/10",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 55,
+      "difference": -25
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/11",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 61,
+      "difference": -31
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/12",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 64,
+      "difference": -34
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/13",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 62,
+      "difference": -32
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/14",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 52,
+      "difference": -23
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/15",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 52,
+      "difference": -23
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/16",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 28,
+      "community_all_rounds": 33,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/17",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 27,
+      "community_all_rounds": 24,
+      "difference": 3
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/18",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 27,
+      "community_all_rounds": 27,
+      "difference": 0
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/19",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 42,
+      "difference": -13
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/20",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 51,
+      "difference": -22
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/21",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 62,
+      "difference": -32
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/22",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 60,
+      "difference": -30
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/23",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 27,
+      "community_all_rounds": 31,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/24",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 27,
+      "community_all_rounds": 35,
+      "difference": -8
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/25",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 60,
+      "difference": -31
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/26",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 52,
+      "difference": -23
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/27",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 55,
+      "difference": -26
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/28",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 50,
+      "difference": -21
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/29",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 67,
+      "difference": -37
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/30",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 45,
+      "difference": -16
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/31",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 27,
+      "community_all_rounds": 31,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/32",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 70,
+      "difference": -40
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/33",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 58,
+      "difference": -28
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/34",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 59,
+      "difference": -30
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/35",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 60,
+      "difference": -30
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/36",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 70,
+      "difference": -40
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/37",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 60,
+      "difference": -30
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/38",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 60,
+      "difference": -31
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.6/39",
+      "stratum": "F200-M5-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 59,
+      "difference": -30
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/0",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 53,
+      "difference": -24
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/1",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 54,
+      "difference": -24
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/2",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 28,
+      "community_all_rounds": 40,
+      "difference": -12
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/3",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 33,
+      "community_all_rounds": 97,
+      "difference": -64
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/4",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 27,
+      "community_all_rounds": 28,
+      "difference": -1
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/5",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 28,
+      "community_all_rounds": 45,
+      "difference": -17
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/6",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 27,
+      "community_all_rounds": 26,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/7",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 52,
+      "difference": -23
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/8",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 50,
+      "difference": -21
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/9",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 67,
+      "difference": -37
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/10",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 55,
+      "difference": -26
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/11",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 32,
+      "community_all_rounds": 77,
+      "difference": -45
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/12",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 27,
+      "community_all_rounds": 32,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/13",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 69,
+      "difference": -39
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/14",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 48,
+      "difference": -19
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/15",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 72,
+      "difference": -42
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/16",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 76,
+      "difference": -46
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/17",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 28,
+      "community_all_rounds": 44,
+      "difference": -16
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/18",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 57,
+      "difference": -28
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/19",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 28,
+      "community_all_rounds": 39,
+      "difference": -11
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/20",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 54,
+      "difference": -25
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/21",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 28,
+      "community_all_rounds": 40,
+      "difference": -12
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/22",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 49,
+      "difference": -20
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/23",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 59,
+      "difference": -30
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/24",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 60,
+      "difference": -30
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/25",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 60,
+      "difference": -30
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/26",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 31,
+      "community_all_rounds": 76,
+      "difference": -45
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/27",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 32,
+      "community_all_rounds": 87,
+      "difference": -55
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/28",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 63,
+      "difference": -33
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/29",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 65,
+      "difference": -35
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/30",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 61,
+      "difference": -31
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/31",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 47,
+      "difference": -18
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/32",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 27,
+      "community_all_rounds": 34,
+      "difference": -7
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/33",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 69,
+      "difference": -39
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/34",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 34,
+      "community_all_rounds": 104,
+      "difference": -70
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/35",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 50,
+      "difference": -21
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/36",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 69,
+      "difference": -39
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/37",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 28,
+      "community_all_rounds": 39,
+      "difference": -11
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/38",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 34,
+      "community_all_rounds": 99,
+      "difference": -65
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.03-p0.8/39",
+      "stratum": "F200-M5-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 27,
+      "community_all_rounds": 34,
+      "difference": -7
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/0",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 34,
+      "community_all_rounds": 89,
+      "difference": -55
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/1",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 132,
+      "difference": -95
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/2",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 132,
+      "difference": -94
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/3",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 143,
+      "difference": -105
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/4",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 35,
+      "community_all_rounds": 102,
+      "difference": -67
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/5",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 40,
+      "community_all_rounds": 154,
+      "difference": -114
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/6",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 36,
+      "community_all_rounds": 114,
+      "difference": -78
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/7",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 142,
+      "difference": -104
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/8",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 131,
+      "difference": -93
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/9",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 126,
+      "difference": -89
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/10",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 135,
+      "difference": -98
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/11",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 124,
+      "difference": -86
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/12",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 41,
+      "community_all_rounds": 152,
+      "difference": -111
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/13",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 129,
+      "difference": -91
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/14",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 40,
+      "community_all_rounds": 149,
+      "difference": -109
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/15",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 41,
+      "community_all_rounds": 147,
+      "difference": -106
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/16",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 35,
+      "community_all_rounds": 108,
+      "difference": -73
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/17",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 134,
+      "difference": -96
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/18",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 40,
+      "community_all_rounds": 139,
+      "difference": -99
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/19",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 117,
+      "difference": -80
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/20",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 132,
+      "difference": -95
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/21",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 31,
+      "community_all_rounds": 72,
+      "difference": -41
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/22",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 29,
+      "community_all_rounds": 49,
+      "difference": -20
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/23",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 33,
+      "community_all_rounds": 82,
+      "difference": -49
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/24",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 35,
+      "community_all_rounds": 106,
+      "difference": -71
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/25",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 135,
+      "difference": -97
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/26",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 39,
+      "community_all_rounds": 136,
+      "difference": -97
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/27",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 35,
+      "community_all_rounds": 112,
+      "difference": -77
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/28",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 126,
+      "difference": -89
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/29",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 41,
+      "community_all_rounds": 143,
+      "difference": -102
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/30",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 123,
+      "difference": -86
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/31",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 131,
+      "difference": -94
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/32",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 39,
+      "community_all_rounds": 139,
+      "difference": -100
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/33",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 116,
+      "difference": -79
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/34",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 42,
+      "community_all_rounds": 161,
+      "difference": -119
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/35",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 36,
+      "community_all_rounds": 120,
+      "difference": -84
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/36",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 123,
+      "difference": -85
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/37",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 36,
+      "community_all_rounds": 127,
+      "difference": -91
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/38",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 130,
+      "difference": -93
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.4/39",
+      "stratum": "F200-M5-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 36,
+      "community_all_rounds": 118,
+      "difference": -82
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/0",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 42,
+      "community_all_rounds": 160,
+      "difference": -118
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/1",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 40,
+      "community_all_rounds": 146,
+      "difference": -106
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/2",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 36,
+      "community_all_rounds": 116,
+      "difference": -80
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/3",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 39,
+      "community_all_rounds": 137,
+      "difference": -98
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/4",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 39,
+      "community_all_rounds": 137,
+      "difference": -98
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/5",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 34,
+      "community_all_rounds": 109,
+      "difference": -75
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/6",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 39,
+      "community_all_rounds": 132,
+      "difference": -93
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/7",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 40,
+      "community_all_rounds": 147,
+      "difference": -107
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/8",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 34,
+      "community_all_rounds": 99,
+      "difference": -65
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/9",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 39,
+      "community_all_rounds": 136,
+      "difference": -97
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/10",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 40,
+      "community_all_rounds": 155,
+      "difference": -115
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/11",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 40,
+      "community_all_rounds": 145,
+      "difference": -105
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/12",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 34,
+      "community_all_rounds": 100,
+      "difference": -66
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/13",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 32,
+      "community_all_rounds": 86,
+      "difference": -54
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/14",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 42,
+      "community_all_rounds": 158,
+      "difference": -116
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/15",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 132,
+      "difference": -94
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/16",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 128,
+      "difference": -91
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/17",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 42,
+      "community_all_rounds": 161,
+      "difference": -119
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/18",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 138,
+      "difference": -101
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/19",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 39,
+      "community_all_rounds": 134,
+      "difference": -95
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/20",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 40,
+      "community_all_rounds": 149,
+      "difference": -109
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/21",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 34,
+      "community_all_rounds": 100,
+      "difference": -66
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/22",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 49,
+      "community_all_rounds": 214,
+      "difference": -165
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/23",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 43,
+      "community_all_rounds": 171,
+      "difference": -128
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/24",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 36,
+      "community_all_rounds": 130,
+      "difference": -94
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/25",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 127,
+      "difference": -90
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/26",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 131,
+      "difference": -93
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/27",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 39,
+      "community_all_rounds": 150,
+      "difference": -111
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/28",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 134,
+      "difference": -96
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/29",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 30,
+      "community_all_rounds": 67,
+      "difference": -37
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/30",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 36,
+      "community_all_rounds": 122,
+      "difference": -86
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/31",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 129,
+      "difference": -92
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/32",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 42,
+      "community_all_rounds": 173,
+      "difference": -131
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/33",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 132,
+      "difference": -94
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/34",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 43,
+      "community_all_rounds": 159,
+      "difference": -116
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/35",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 39,
+      "community_all_rounds": 137,
+      "difference": -98
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/36",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 114,
+      "difference": -77
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/37",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 39,
+      "community_all_rounds": 130,
+      "difference": -91
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/38",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 42,
+      "community_all_rounds": 165,
+      "difference": -123
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.6/39",
+      "stratum": "F200-M5-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 36,
+      "community_all_rounds": 123,
+      "difference": -87
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/0",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 40,
+      "community_all_rounds": 149,
+      "difference": -109
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/1",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 35,
+      "community_all_rounds": 109,
+      "difference": -74
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/2",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 34,
+      "community_all_rounds": 91,
+      "difference": -57
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/3",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 39,
+      "community_all_rounds": 141,
+      "difference": -102
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/4",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 39,
+      "community_all_rounds": 146,
+      "difference": -107
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/5",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 128,
+      "difference": -91
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/6",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 127,
+      "difference": -90
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/7",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 40,
+      "community_all_rounds": 146,
+      "difference": -106
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/8",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 39,
+      "community_all_rounds": 141,
+      "difference": -102
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/9",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 39,
+      "community_all_rounds": 136,
+      "difference": -97
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/10",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 35,
+      "community_all_rounds": 109,
+      "difference": -74
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/11",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 36,
+      "community_all_rounds": 112,
+      "difference": -76
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/12",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 39,
+      "community_all_rounds": 151,
+      "difference": -112
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/13",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 133,
+      "difference": -96
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/14",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 41,
+      "community_all_rounds": 160,
+      "difference": -119
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/15",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 113,
+      "difference": -76
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/16",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 39,
+      "community_all_rounds": 134,
+      "difference": -95
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/17",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 40,
+      "community_all_rounds": 148,
+      "difference": -108
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/18",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 42,
+      "community_all_rounds": 169,
+      "difference": -127
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/19",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 34,
+      "community_all_rounds": 104,
+      "difference": -70
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/20",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 42,
+      "community_all_rounds": 157,
+      "difference": -115
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/21",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 42,
+      "community_all_rounds": 150,
+      "difference": -108
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/22",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 41,
+      "community_all_rounds": 156,
+      "difference": -115
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/23",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 128,
+      "difference": -90
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/24",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 125,
+      "difference": -87
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/25",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 136,
+      "difference": -98
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/26",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 39,
+      "community_all_rounds": 138,
+      "difference": -99
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/27",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 127,
+      "difference": -89
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/28",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 40,
+      "community_all_rounds": 143,
+      "difference": -103
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/29",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 132,
+      "difference": -94
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/30",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 122,
+      "difference": -85
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/31",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 42,
+      "community_all_rounds": 163,
+      "difference": -121
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/32",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 131,
+      "difference": -93
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/33",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 39,
+      "community_all_rounds": 126,
+      "difference": -87
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/34",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 42,
+      "community_all_rounds": 159,
+      "difference": -117
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/35",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 40,
+      "community_all_rounds": 141,
+      "difference": -101
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/36",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 39,
+      "community_all_rounds": 153,
+      "difference": -114
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/37",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 37,
+      "community_all_rounds": 125,
+      "difference": -88
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/38",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 38,
+      "community_all_rounds": 130,
+      "difference": -92
+    },
+    {
+      "case_id": "evaluation/F200-M5-q0.1-p0.8/39",
+      "stratum": "F200-M5-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 41,
+      "community_all_rounds": 150,
+      "difference": -109
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/0",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/1",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 28,
+      "difference": -12
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/2",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/3",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/4",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 26,
+      "difference": -10
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/5",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/6",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 25,
+      "difference": -9
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/7",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/8",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/9",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/10",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/11",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/12",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/13",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 26,
+      "difference": -10
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/14",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/15",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/16",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/17",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 14,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/18",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/19",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 14,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/20",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/21",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/22",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/23",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/24",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/25",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/26",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/27",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/28",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 14,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/29",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/30",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 14,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/31",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/32",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 14,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/33",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/34",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/35",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 14,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/36",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/37",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/38",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.4/39",
+      "stratum": "F20-M50-q0.03-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/0",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/1",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/2",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/3",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/4",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/5",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/6",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/7",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/8",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/9",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/10",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 21,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/11",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/12",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 14,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/13",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/14",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/15",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/16",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 23,
+      "difference": -7
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/17",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 14,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/18",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 17,
+      "difference": -7
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/19",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 14,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/20",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 26,
+      "difference": -10
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/21",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 27,
+      "difference": -11
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/22",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/23",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 17,
+      "difference": -7
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/24",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/25",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 25,
+      "difference": -9
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/26",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/27",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/28",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/29",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/30",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/31",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/32",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/33",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/34",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/35",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/36",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/37",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 17,
+      "difference": -7
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/38",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 17,
+      "difference": -7
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.6/39",
+      "stratum": "F20-M50-q0.03-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/0",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/1",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/2",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 27,
+      "difference": -11
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/3",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/4",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 14,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/5",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/6",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/7",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/8",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 26,
+      "difference": -10
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/9",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/10",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 14,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/11",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/12",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/13",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/14",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/15",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/16",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/17",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/18",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 37,
+      "difference": -15
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/19",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/20",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/21",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 17,
+      "difference": -7
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/22",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/23",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 14,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/24",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/25",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/26",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/27",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/28",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/29",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/30",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/31",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/32",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/33",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/34",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/35",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 17,
+      "difference": -7
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/36",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/37",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/38",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.03-p0.8/39",
+      "stratum": "F20-M50-q0.03-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/0",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 33,
+      "difference": -11
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/1",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 25,
+      "difference": -9
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/2",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 35,
+      "difference": -13
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/3",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 28,
+      "community_all_rounds": 48,
+      "difference": -20
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/4",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/5",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/6",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 17,
+      "difference": -7
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/7",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 26,
+      "difference": -10
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/8",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 25,
+      "difference": -9
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/9",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/10",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 23,
+      "difference": -7
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/11",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/12",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 25,
+      "difference": -9
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/13",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 25,
+      "difference": -9
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/14",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 36,
+      "difference": -14
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/15",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 25,
+      "difference": -9
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/16",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 25,
+      "difference": -9
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/17",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 28,
+      "community_all_rounds": 45,
+      "difference": -17
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/18",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 28,
+      "difference": -12
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/19",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 28,
+      "difference": -12
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/20",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 25,
+      "difference": -9
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/21",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 28,
+      "community_all_rounds": 41,
+      "difference": -13
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/22",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/23",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 33,
+      "difference": -11
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/24",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/25",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 37,
+      "difference": -15
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/26",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 24,
+      "difference": -8
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/27",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 24,
+      "difference": -8
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/28",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 17,
+      "difference": -7
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/29",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 34,
+      "difference": -12
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/30",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 27,
+      "difference": -11
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/31",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/32",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/33",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/34",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 27,
+      "difference": -11
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/35",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 36,
+      "difference": -14
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/36",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 28,
+      "community_all_rounds": 48,
+      "difference": -20
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/37",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/38",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.4/39",
+      "stratum": "F20-M50-q0.1-p0.4",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/0",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 36,
+      "difference": -14
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/1",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 33,
+      "difference": -11
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/2",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 37,
+      "difference": -15
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/3",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 26,
+      "difference": -10
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/4",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 27,
+      "difference": -11
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/5",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/6",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 35,
+      "difference": -13
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/7",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 27,
+      "difference": -11
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/8",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 35,
+      "difference": -13
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/9",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/10",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 35,
+      "community_all_rounds": 57,
+      "difference": -22
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/11",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/12",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 36,
+      "difference": -14
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/13",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 29,
+      "difference": -13
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/14",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 26,
+      "difference": -10
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/15",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 28,
+      "difference": -12
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/16",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 35,
+      "community_all_rounds": 54,
+      "difference": -19
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/17",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 35,
+      "community_all_rounds": 56,
+      "difference": -21
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/18",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/19",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 28,
+      "difference": -12
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/20",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 14,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/21",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/22",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 14,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/23",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 27,
+      "difference": -11
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/24",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/25",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 35,
+      "community_all_rounds": 52,
+      "difference": -17
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/26",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/27",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 37,
+      "difference": -15
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/28",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/29",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 37,
+      "difference": -15
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/30",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 35,
+      "community_all_rounds": 52,
+      "difference": -17
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/31",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 26,
+      "difference": -10
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/32",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 17,
+      "difference": -7
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/33",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 25,
+      "difference": -9
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/34",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 14,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/35",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/36",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 17,
+      "difference": -7
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/37",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/38",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 36,
+      "difference": -14
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.6/39",
+      "stratum": "F20-M50-q0.1-p0.6",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/0",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 35,
+      "difference": -13
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/1",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 28,
+      "difference": -12
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/2",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 14,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/3",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 28,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/4",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 24,
+      "difference": -8
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/5",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 36,
+      "difference": -14
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/6",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 36,
+      "difference": -14
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/7",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 26,
+      "difference": -10
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/8",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 17,
+      "difference": -7
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/9",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 25,
+      "difference": -9
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/10",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 32,
+      "difference": -10
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/11",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 14,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/12",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 38,
+      "difference": -16
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/13",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 35,
+      "difference": -13
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/14",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 37,
+      "difference": -15
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/15",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/16",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/17",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 36,
+      "difference": -14
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/18",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 37,
+      "difference": -15
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/19",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 24,
+      "difference": -8
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/20",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 27,
+      "difference": -11
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/21",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/22",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/23",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 14,
+      "difference": -4
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/24",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/25",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 16,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/26",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 28,
+      "difference": -12
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/27",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 36,
+      "difference": -14
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/28",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 26,
+      "difference": -10
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/29",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 26,
+      "difference": -10
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/30",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/31",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 17,
+      "difference": -7
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/32",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 36,
+      "difference": -14
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/33",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 3,
+      "community_all_rounds": 2,
+      "difference": 1
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/34",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 22,
+      "difference": -6
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/35",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 16,
+      "community_all_rounds": 28,
+      "difference": -12
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/36",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 28,
+      "community_all_rounds": 45,
+      "difference": -17
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/37",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 38,
+      "difference": -16
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/38",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 22,
+      "community_all_rounds": 36,
+      "difference": -14
+    },
+    {
+      "case_id": "evaluation/F20-M50-q0.1-p0.8/39",
+      "stratum": "F20-M50-q0.1-p0.8",
+      "selected_arm": "family_screen",
+      "selected_rounds": 10,
+      "community_all_rounds": 15,
+      "difference": -5
+    }
+  ],
+  "metrics_sha256": "4660ea58baf9d766b4d24859038707f20d4f31a736292def121ba8d5b8ad303a"
+}

@@ -1,0 +1,12 @@
+{
+  "choices": {
+    "1": "community_all",
+    "4": "family_screen",
+    "8": "family_screen",
+    "32": "family_screen"
+  },
+  "calibration_rows": 7680,
+  "calibration_metrics_sha256": "885d2b2a51fc9e1fc75fd7f4a1c08159fd536aa653c6f74fd3c23fac10909086",
+  "calibration_trace_sha256": "d0189828594993aaf424ac266d86afe8fa42b767e7320bda9a9e3e71616415e3",
+  "evaluation_policy_traces_executed_at_selection": false
+}
