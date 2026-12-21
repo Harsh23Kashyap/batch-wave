@@ -4,8 +4,8 @@ Fewer tests do not necessarily finish sooner. This independent finite-capacity a
 
 At capacity 8, calibration chose the simple family screen. Its mean 22.529 rounds compares with 55.323 for the specified community R=M implementation, while using more tests: 174.875 versus 111.669. The paired difference is −32.794 rounds, 95% stratified interval −33.942 to −31.650. There is **no improvement over the family-screen control itself**. At capacity 1, R=M uses fewer rounds on average. These are synthetic unit-duration costs under fixed batch barriers, not observed production time.
 
-- [Review desk](https://harsh 23 kashyap.github.io/batch-wave/)
-- [Source paper](https://proceedings.mlr.press/v 130/nikolopoulos 21 a.html): Nikolopoulos, Srinivasavaradhan, Guo, Fragouli and Diggavi, AISTATS 2021.
+- [Review desk](https://harsh23kashyap.github.io/batch-wave/)
+- [Source paper](https://proceedings.mlr.press/v130/nikolopoulos21a.html): Nikolopoulos, Srinivasavaradhan, Guo, Fragouli and Diggavi, AISTATS 2021.
 - [Frozen protocol](PROTOCOL.md), [reading ledger](SOURCE_READING.md), [findings](FINDINGS.md), [source metadata correction](SOURCE_STATUS.md).
 - [First complete outputs](first-results/), including every pool/outcome in compressed traces.
 
